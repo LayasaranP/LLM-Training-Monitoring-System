@@ -1,0 +1,5 @@
+{
+  "name": "LLM Training Monitor",
+  "description": "Real-time monitoring dashboard for LLM training runs, featuring live metrics, system stats, and log streaming.",
+  "requestFramePermissions": []
+}
